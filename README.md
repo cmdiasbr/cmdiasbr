@@ -16,12 +16,11 @@ and research medical AI as a PhD candidate.
 
 <br>
 
-- 🔬 Currently **AI R&D Specialist** at **Samsung Brasil**, building ML models for wearables — sleep and wellness signal classification
-- 🎓 Finishing a **PhD in Applied Computing** (Unisinos) — NLP + Computer Vision for teledermatology
+- 🎓 Currently finishing a **PhD in Applied Computing** (Unisinos) — NLP + Computer Vision for teledermatology
+- 🧪 Freelancing on AI evaluation and agentic coding tasks
 - 📚 6 publications · 86 citations · 3 best-paper awards — see [Google Scholar](https://scholar.google.com.br/citations?hl=pt-BR&user=73dzoHUAAAAJ) / [Lattes](http://lattes.cnpq.br/1548809558838460)
-- 🛠 Previously shipped ML in production at Globo (GenAI), ClearSale (antifraud/MLOps) and PixForce (computer vision)
-- 👯 Open to collaborating on computer vision, applied NLP and MLOps projects
-
+- 🛠 Previously shipped ML at Samsung Brasil (wearables — sleep & wellness signals), Globo (GenAI), ClearSale (antifraud/MLOps) and PixForce (computer vision)
+- 👯 Open to collaborating on computer vision, applied NLP and MLOps projects — and to new roles
 <br>
 
 ### Stack
